@@ -1,7 +1,8 @@
-# Vertibuds
-A wearable system designed to help people living with chronic vertigo.
+
+
 
 # VertiBuds
+A wearable system designed to help people living with chronic vertigo.
 
 ## Inspiration
 
