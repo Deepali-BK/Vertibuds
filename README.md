@@ -24,6 +24,12 @@ That question became the foundation of **VertiBuds**.
 
 ---
 
+## Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/n7ZQ-i_qR4U/0.jpg)](https://youtube.com/shorts/n7ZQ-i_qR4U)
+
+---
+
 ## The Problem
 
 Most existing solutions for vertigo or balance-related conditions are **reactive**.
